@@ -1,0 +1,694 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #fffaf0;
+    color: #111;
+    font-family: "DM Sans", sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: min(1180px, 90%);
+    margin: auto;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.nav-wrap {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(255, 250, 240, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 2px solid #111;
+}
+
+.nav {
+    height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-weight: 900;
+    letter-spacing: -1px;
+    font-size: 1.2rem;
+}
+
+.logo span {
+    color: #f47f52;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    font-weight: 700;
+}
+
+.nav-links a {
+    transition: 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    transform: translateY(-2px);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+}
+
+.nav-cta {
+    background: #111;
+    color: white;
+    padding: 13px 18px;
+    border: 2px solid #111;
+    border-radius: 999px;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 680px;
+
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+
+    gap: 30px;
+
+    align-items: center;
+
+    padding: 70px 0;
+}
+
+.eyebrow {
+    font-size: 0.78rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+
+    margin: 0 0 18px;
+}
+
+.hero h1,
+.page-hero h1,
+.contact h1 {
+    font-family: "Space Grotesk";
+
+    font-size: clamp(4rem, 8vw, 7.5rem);
+
+    line-height: 0.82;
+
+    letter-spacing: -6px;
+
+    margin: 0 0 30px;
+
+    font-weight: 700;
+}
+
+.hero h1 span,
+.page-hero h1 span,
+.contact h1 span {
+    color: #f47f52;
+}
+
+.lead {
+    max-width: 570px;
+
+    font-size: 1.1rem;
+
+    line-height: 1.7;
+}
+
+.hero-actions {
+    display: flex;
+
+    gap: 24px;
+
+    align-items: center;
+
+    margin-top: 32px;
+}
+
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+
+    padding: 16px 24px;
+
+    border: 3px solid #111;
+
+    border-radius: 999px;
+
+    font-weight: 900;
+
+    cursor: pointer;
+}
+
+.btn-dark {
+    background: #111;
+    color: white;
+
+    box-shadow: 5px 5px 0 #f6c945;
+
+    transition: 0.2s;
+}
+
+.btn-dark:hover {
+    transform: translate(3px, 3px);
+
+    box-shadow: 2px 2px 0 #f6c945;
+}
+
+.text-link {
+    font-weight: 900;
+}
+
+
+/* =========================
+   HERO ART
+========================= */
+
+.hero-art {
+    height: 520px;
+
+    position: relative;
+}
+
+.sun {
+    position: absolute;
+
+    width: 300px;
+    height: 300px;
+
+    border-radius: 50%;
+
+    background: #f6c945;
+
+    right: 80px;
+    top: 65px;
+
+    border: 3px solid #111;
+}
+
+.shape {
+    position: absolute;
+
+    border: 3px solid #111;
+}
+
+.shape-a {
+    width: 230px;
+    height: 110px;
+
+    background: #f7a681;
+
+    transform: rotate(-16deg);
+
+    right: 0;
+    bottom: 75px;
+}
+
+.shape-b {
+    width: 120px;
+    height: 120px;
+
+    border-radius: 50%;
+
+    background: #fff;
+
+    left: 45px;
+    bottom: 25px;
+}
+
+.sticker {
+    position: absolute;
+
+    background: #111;
+    color: white;
+
+    padding: 24px;
+
+    font-weight: 900;
+
+    line-height: 1.05;
+
+    transform: rotate(8deg);
+
+    left: 0;
+    top: 85px;
+
+    box-shadow: 8px 8px 0 #f47f52;
+}
+
+.art-card {
+    position: absolute;
+
+    background: white;
+
+    border: 3px solid #111;
+
+    padding: 25px;
+
+    font-family: "Space Grotesk";
+
+    font-weight: 700;
+
+    font-size: 2rem;
+
+    line-height: 0.9;
+
+    right: 25px;
+    bottom: 35px;
+
+    transform: rotate(5deg);
+
+    box-shadow: 8px 8px 0 #111;
+}
+
+.art-card span {
+    display: block;
+
+    color: #f47f52;
+
+    margin-top: 20px;
+}
+
+
+/* =========================
+   MARQUEE
+========================= */
+
+.marquee {
+    overflow: hidden;
+
+    background: #f47f52;
+
+    border-block: 3px solid #111;
+
+    padding: 14px 0;
+
+    font-weight: 900;
+
+    white-space: nowrap;
+}
+
+.marquee div {
+    animation: scroll 18s linear infinite;
+}
+
+@keyframes scroll {
+    to {
+        transform: translateX(-30%);
+    }
+}
+
+
+/* =========================
+   INTRO
+========================= */
+
+.intro {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 80px;
+
+    padding: 120px 0;
+}
+
+.intro h2,
+.section-head h2 {
+    font-family: "Space Grotesk";
+
+    font-size: clamp(2.5rem, 5vw, 5rem);
+
+    line-height: 0.9;
+
+    letter-spacing: -3px;
+
+    margin: 0;
+}
+
+.intro-text {
+    font-size: 1.35rem;
+
+    line-height: 1.6;
+}
+
+.circle-link {
+    display: flex;
+
+    width: 145px;
+    height: 145px;
+
+    border-radius: 50%;
+
+    background: #f6c945;
+
+    border: 3px solid #111;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    font-weight: 900;
+
+    font-size: 0.9rem;
+
+    margin-top: 35px;
+
+    transition: 0.25s;
+}
+
+.circle-link:hover {
+    transform: rotate(10deg) scale(1.05);
+}
+
+
+/* =========================
+   SERVICES
+========================= */
+
+.services-preview {
+    padding-bottom: 80px;
+}
+
+.section-head {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: end;
+
+    margin-bottom: 35px;
+}
+
+.section-head > a {
+    font-weight: 900;
+}
+
+.service-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+.card {
+    min-height: 340px;
+
+    border: 3px solid #111;
+
+    padding: 28px;
+
+    box-shadow: 7px 7px 0 #111;
+
+    transition: 0.25s;
+}
+
+.card:hover {
+    transform: translate(-5px, -5px);
+}
+
+.card span {
+    font-weight: 900;
+}
+
+.card h3 {
+    font-family: "Space Grotesk";
+
+    font-size: 2.4rem;
+
+    margin-top: 100px;
+
+    margin-bottom: 10px;
+}
+
+.card p {
+    line-height: 1.5;
+}
+
+.peach {
+    background: #f7a681;
+}
+
+.yellow {
+    background: #f6c945;
+}
+
+.cream {
+    background: #f1e2c2;
+}
+
+
+/* =========================
+   WORK
+========================= */
+
+.work-tease {
+    padding: 120px 0;
+}
+
+.work-grid {
+    display: grid;
+
+    grid-template-columns: 1.25fr 0.75fr;
+
+    gap: 20px;
+}
+
+.project {
+    min-height: 430px;
+
+    border: 3px solid #111;
+
+    padding: 30px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: end;
+
+    transition: 0.25s;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+.project:hover {
+    transform: rotate(-1deg) scale(1.01);
+
+    box-shadow: 8px 8px 0 #111;
+}
+
+.project span {
+    font-weight: 900;
+
+    font-size: 0.75rem;
+
+    letter-spacing: 1px;
+}
+
+.project h3 {
+    font-family: "Space Grotesk";
+
+    font-size: 4.5rem;
+
+    line-height: 0.8;
+
+    margin: 14px 0 0;
+
+    letter-spacing: -4px;
+}
+
+.project b {
+    font-size: 2rem;
+}
+
+.project-one {
+    background: #f7a681;
+}
+
+.project-two {
+    background: #f6c945;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    border-top: 3px solid #111;
+
+    margin-top: 80px;
+}
+
+.footer-inner {
+    min-height: 110px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+.footer-inner p {
+    margin: 0;
+}
+
+.footer-inner > a {
+    font-weight: 900;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 800px) {
+
+    .nav {
+        height: 68px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+
+        position: absolute;
+
+        top: 68px;
+        left: 0;
+
+        width: 100%;
+
+        background: #fffaf0;
+
+        border-bottom: 3px solid #111;
+
+        padding: 20px;
+
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links a {
+        text-align: center;
+
+        padding: 10px;
+    }
+
+
+    .hero {
+        grid-template-columns: 1fr;
+
+        padding: 55px 0;
+    }
+
+    .hero h1,
+    .page-hero h1,
+    .contact h1 {
+        letter-spacing: -4px;
+    }
+
+    .hero-art {
+        height: 370px;
+    }
+
+    .sun {
+        width: 210px;
+        height: 210px;
+
+        right: 20px;
+    }
+
+    .sticker {
+        top: 45px;
+    }
+
+    .art-card {
+        font-size: 1.5rem;
+    }
+
+
+    .intro {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+
+        padding: 80px 0;
+    }
+
+
+    .service-grid,
+    .work-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .section-head {
+        align-items: start;
+
+        gap: 20px;
+
+        flex-direction: column;
+    }
+
+
+    .project h3 {
+        font-size: 3rem;
+    }
+
+
+    .footer-inner {
+        padding: 25px 0;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+}
